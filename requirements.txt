@@ -1,0 +1,26 @@
+# TowerIQ — Python Dependencies
+# Install with: pip install -r requirements.txt
+# Python 3.11+ required
+
+# Web framework
+streamlit>=1.32.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.26.0
+openpyxl>=3.1.0
+
+# Machine learning
+scikit-learn>=1.4.0
+
+# Visualisation
+plotly>=5.18.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# PDF generation
+reportlab>=4.1.0
+
+# Utilities
+python-dotenv>=1.0.0

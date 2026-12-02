@@ -1,0 +1,50 @@
+# TowerIQ .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+*.env
+
+# Database (do not commit data)
+*.db
+*.sqlite
+*.sqlite3
+
+# Trained models (large binary files)
+models/*.pkl
+models/*.joblib
+
+# Generated data
+data/demo/synthetic_demo.csv
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/

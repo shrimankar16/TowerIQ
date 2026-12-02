@@ -1,0 +1,30 @@
+version: "3.9"
+
+services:
+  toweriq:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: toweriq_app
+    ports:
+      - "8501:8501"
+    volumes:
+      # Persist database and generated data between restarts
+      - toweriq_data:/app/data
+      - toweriq_models:/app/models
+      - toweriq_db:/app
+    environment:
+      - TOWERIQ_DB_PATH=/app/toweriq.db
+      - LOG_LEVEL=INFO
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8501/_stcore/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+volumes:
+  toweriq_data:
+  toweriq_models:
+  toweriq_db:
