@@ -3,6 +3,12 @@
 > **Yantrayuv Assignment Submission**  
 > An end-to-end ML-powered building energy management and efficiency optimisation platform.
 
+## 🚀 Live Demo
+
+**[Launch TowerIQ App →](https://toweriq.streamlit.app/)**
+
+The application is deployed and accessible at: **https://toweriq.streamlit.app/**
+
 ---
 
 ## Table of Contents
@@ -336,6 +342,12 @@ Docker Compose creates named volumes for `data/`, `models/`, and the SQLite data
 ---
 
 ## Cloud Deployment
+
+### ✅ Currently Deployed
+
+**Live Application:** https://toweriq.streamlit.app/
+
+The application is currently deployed on Streamlit Community Cloud and is publicly accessible.
 
 ### Option 1: Streamlit Community Cloud
 
